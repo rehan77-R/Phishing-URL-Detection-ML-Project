@@ -16,5 +16,3 @@ LINKS
 5. GitHub repository:
    https://github.com/rehan77-R/Phishing-URL-Detection-ML-Project
 
-6. Colab notebook (optional):
-   >>> ADD LINK HERE (or delete this line) <<<

@@ -25,7 +25,7 @@ See `Dataset/Dataset_Information.txt` for details.
 ## Folder structure
 ```
 Code/            ML_Project.ipynb, requirements.txt
-Report/          ML_Project_Report.pdf
+Report/          ML_Project_Report.pdf, Turnitin_Report.pdf, Turnitin_AI_Screenshot.jpeg
 Presentation/    ML_Project_Presentation.pptx
 Dataset/         Dataset_Information.txt, PhiUSIIL_Phishing_URL_Dataset.csv
 README.md
