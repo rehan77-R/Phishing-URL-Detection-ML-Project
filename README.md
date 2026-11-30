@@ -2,7 +2,7 @@
 
 **Course:** Introduction to Machine Learning  
 **Instructor:** Muddassir Ahmed  
-**Students:** M Rehan (SAP 70151032) and Talha Maalik (SAP 70146615)
+**Students:** Muhammad Rehan Hanif (SAP 70151032) and Talha Maalik (SAP 70146615)
 
 ## About the project
 Many studies report 99% or higher scores for phishing URL detection. This project asks why the scores are so high and how far we can trust them.
