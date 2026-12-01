@@ -11,7 +11,7 @@ LINKS
    https://doi.org/10.1016/j.cose.2023.103545
 
 4. Google Drive presentation video (view access only for the teacher):
-  https://drive.google.com/file/d/1bQzmcImgVutrKQekNdDQxEstTcADS8aN/view?usp=drive_link
+  https://drive.google.com/file/d/1LZhY1OBk13YyodLnKrU_YUKF8_XyNa5e/view?usp=sharing
 
 5. GitHub repository:
    https://github.com/rehan77-R/Phishing-URL-Detection-ML-Project
